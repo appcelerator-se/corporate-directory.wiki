@@ -2,27 +2,33 @@
 Corporate Directory Mobile Application for iOS and Android
 ==========================================================
 
+## Overview
 
-## Outline
+## App Design
 
-* Overview
+## App Framework
+    ### Using CORE for app management
+    ### Navigation Strategies
+    	#### iOS 
+    		##### NavigationWindow
+    	#### Android
+    		##### Action Bar & Menu
+    ### Styles & Themes
+    	#### Global Styles
+    		##### About Alloy Bootstrap
+    	#### Android Themes
+    	#### Icon Fonts
 
-* App Design
+## The Directory List
 
-* App Framework
-    * Using CORE for app management
-    * Navigation Strategies
-    	* iOS 
-    	* Android
-    * Styles & Themes
-    	* Global Styles
-    		* About Alloy Bootstrap
-    	* Android Themes
-    	* Icon Fonts
+	### Getting the Data
+		### Local Storage vs Remote Data Sources
+	
+	### Setup the Listview
+		#### The XML Tree
+		#### Adding Logic
+		#### Making it pretty
+	
+	### Adding Search
 
-* Using App Factory Approach
-	* Widget Strategies
-	* Login Widget
-
-* 
 

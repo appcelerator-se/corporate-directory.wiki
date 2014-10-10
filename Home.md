@@ -1,4 +1,5 @@
-[apple-icon]:http://www.showgizmo.com/assets/icons/platforms/apple_logo_25px-fcb912b05e7fb5759cf366e78985c1df.png
+[apple-icon]:http://i0.wp.com/mapofsaltspring.com/images/ks_apple_icon.gif?resize=12%2C12
+[android-icon]:http://cdn.altrn.tv/icons/android_52807.png?width=12&height=12&mode=crop&anchor=middlecenter
 
 
 Corporate Directory Mobile Application for iOS and Android
@@ -42,16 +43,17 @@ As mentioned above, I wanted to make sure that we were leveraging platform speci
 
 * ![ios][apple-icon] NavigationWindow - The standard controller for master detail applications on iOS
 
-* List Index (iOS) - This is a feature of iOS to allow quickly search through a TableView or ListView. In iOS 7, they updated the UI for this, and in my opinion, not for the better. So while i implemented the feature, i hide it by default and allow a swipe on the list to enable it.
+* ![ios][apple-icon] List Index - This is a feature of iOS to allow quickly search through a TableView or ListView. In iOS 7, they updated the UI for this, and in my opinion, not for the better. So while i implemented the feature, i hide it by default and allow a swipe on the list to enable it.
 
 ** SHOW ANIMATED GIF FOR ACCESSING THE DIRECTORY INDEX **
 
-* Bookmark Button (iOS) - The search bar for iOS has a prebuilt feature for accessing bookmarks, so we leveraged this capability
+* ![ios][apple-icon] Bookmark Button - The search bar for iOS has a prebuilt feature for accessing bookmarks, so we leveraged this capability
 
 ** SHOW PICTURE OF THE SEARCHBAR FOR IOS **
 
-* ActionBar (Android) - The 
-* Bookmark Button (Android) - For Android, this is typically a behavior that would exist within the Action Bar as a menu item, so I went ahead with that pattern.
+* ![android][android-icon] ActionBar  - The standard UI for Android Applications Titles and Menus
+
+* ![android][android-icon] Bookmark Button - For Android, this is typically a behavior that would exist within the Action Bar as a menu item, so I went ahead with that pattern.
 
 We'll see how these were implemented when we actually talk about the application Architecture and pages in the next section.
 

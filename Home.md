@@ -96,7 +96,7 @@ To solve the problem above for this app, I elected to take advantage of a Scroll
 
 ## App Framework
 
-So lets get started with 
+So lets get started with the code. As an overview, we are going to be looking at  
 
 ### ![core][core-icon] Core
 

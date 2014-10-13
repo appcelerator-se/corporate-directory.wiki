@@ -91,7 +91,7 @@ To solve the problem above for this app, I elected to take advantage of a Scroll
 
 	* Location Map - Displays the contacts location on the map
 
-	![android][android-icon] For this app, we're leveraging the latest Map Module from Appcelerator. This allows us to have access to Google's latest version of Maps on the Android operating systems. See the documentation on Appcelerator's website for leveraging [Google Maps v2 on Android](http://docs.appcelerator.com/platform/latest/#!/guide/Google_Maps_v2_for_Android)
+![android][android-icon] Note:  For this app, we're leveraging the latest Map Module from Appcelerator. This allows us to have access to Google's latest version of Maps on the Android operating systems. See the documentation on Appcelerator's website for leveraging [Google Maps v2 on Android](http://docs.appcelerator.com/platform/latest/#!/guide/Google_Maps_v2_for_Android)
 
 
 ## App Framework

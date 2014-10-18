@@ -1,6 +1,6 @@
 Table Of Contents
 
-* App Design
+* <a href="@featuresAndDesign">Features & Design</a>
 * App Framework
 * Directory List
 * Contact Details

@@ -14,7 +14,7 @@ One of the most popular use cases is the _Corporate Directory_. As it turns out 
 
 This example application, is designed to help teach some of the basics of mobile application development with Appcelerator Titanium and the Alloy MVC Framework, while also acting as useful template for starting your own directory project.
 
-## Features & Design
+## <a name="featuresAndDesign" />Features & Design
 
 Every mobile app starts off with a good design. For this project, I set out with a few key goals in mind that would help define and regulate the scope of the project.
 

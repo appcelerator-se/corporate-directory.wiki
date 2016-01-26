@@ -1,6 +1,6 @@
 Table Of Contents
 
-* <a href="@featuresAndDesign">Features & Design</a>
+* [Features & Design](https://github.com/appcelerator-se/corporate-directory/wiki#features--design)
 * App Framework
 * Directory List
 * Contact Details

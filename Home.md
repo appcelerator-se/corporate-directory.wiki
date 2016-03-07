@@ -331,7 +331,7 @@ Above, you can see that the indexes are created by capturing the first character
 iOS also supports a ListView index allowing you to filter the sections based on ListSection header titles. This can be a very useful feature for helping users quickly search for a particular contact.
 
 <div style="text-align:center"/>
-	<img src="/images/index.png" />
+	<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/index.png" />
 </div>
 
 The corporate directory app has this feature built in, however its hidden by default. You can enable the index by swiping left on any of the ListView section headers to expose the feature. Titanium again makes this easy.  

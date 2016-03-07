@@ -8,11 +8,6 @@ Appcelerator Studio ships with many samples for new developers to leverage as le
 
 This exercise will be a walkthrough of the Corporate Directory app to demonstrate the use of Titanium and Alloy for developing mobile apps.
 
-## Prerequisites
-* Appcelerator standard learning path training
-
-## App walkthrough
-
 ### Cross Platform Navigation
 
 This is a simple application, only two major screens. However we wanted to make sure and leverage a cross platform navigation strategy that could be leverage no matter how many screens are present in the application. This is simple to accomplish and provides a basis for create a great apps for iOS, Android and Windows, and still using native platform design paradims.

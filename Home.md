@@ -4,8 +4,6 @@
 [core-git]:https://github.com/rblalock/core
 [core-icon]:https://raw.githubusercontent.com/rblalock/core/master/demo_app/app/assets/images/corejs.png
 
-
-# TI-001 Corporate Directory
 Appcelerator Studio ships with many samples for new developers to leverage as learning tools. The Corporate Directory app, showcases cross platform development, benefits of Titanium Stylesheets and Alloy Backbone / Models.
 
 This exercise will be a walkthrough of the Corporate Directory app to demonstrate the use of Titanium and Alloy for developing mobile apps.

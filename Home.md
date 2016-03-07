@@ -1,9 +1,3 @@
-[appcelerator.com]:http://www.appcelerator.com
-[apple-icon]:http://i0.wp.com/mapofsaltspring.com/images/ks_apple_icon.gif?resize=12%2C12
-[android-icon]:http://cdn.altrn.tv/icons/android_52807.png?width=12&height=12&mode=crop&anchor=middlecenter
-[core-git]:https://github.com/rblalock/core
-[core-icon]:https://raw.githubusercontent.com/rblalock/core/master/demo_app/app/assets/images/corejs.png
-
 Appcelerator Studio ships with many samples for new developers to leverage as learning tools. The Corporate Directory app, showcases cross platform development, benefits of Titanium Stylesheets and Alloy Backbone / Models.
 
 This exercise will be a walkthrough of the Corporate Directory app to demonstrate the use of Titanium and Alloy for developing mobile apps.
@@ -95,7 +89,7 @@ experience for the end user. These are created by providing images with specific
 The corporate directory application leverages a simple custom splash screen with the Appcelerator Logo prominently featured in the center.
 
 <div style="text-align:center"/>
-	<img src="/images/splash-screen.png" />
+	<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/editAction-1.png" />
 </div>
 
 > Note: Apple prefers developers to take the approach of minimizing the perceived startup time
@@ -108,7 +102,7 @@ of your app by using simple splash screens. While going against this recomendati
 Included in this example app is a loading animation of a rocket blasting off. While all data is actually shipped with the sample, and there was not a need to actually load data here, it was included as an example of animation capabilities of Titanium. Titanium supports several types of animations techniques that are cross platform using `Ti.UI.ImageView` and `Ti.UI.Animation` objects.
 
 <div style="text-align:center"/>
-	<img src="/images/loading-screen.png" />
+	<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/loading-screen.png" />
 </div>
 
 This particular example leverages the included `Ti.UI.ImageView` image array animation and the `Ti.UI.Animation` object along with the `.animate` method inherited from `Ti.UI.View` objects. The ImageView animation is very similar to sprite animation, except that you don't have direct control of what image is showing. To leverage this style of animation, you pass an array of images to the `images` property of the `Ti.UI.ImageView`. The `Ti.UI.ImageView` has methods called `start()` and `stop()` that control the animation.
@@ -279,7 +273,7 @@ iOS allows for additionaly functionality tied to the `Ti.UI.ListView` to enhance
 Swiping left on a ListItem (row) will reveal the associated edit action - Adding or Removing a Favorite. This provides quick capability to the end user streamlining the experience.
 
 <div style="text-align:center"/>
-	<img src="/images/editAction-1.png" />
+	<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/editAction-1.png" />
 </div>
 
 Edit Actions are really easy to use, and provide a slick UI element to improve the overall functionality of your app. Much like adding search text to your ListView, on the row properties, you can include an `editActions` property with an array of objects that represent the actions that are available.
@@ -297,7 +291,7 @@ Edit Actions are really easy to use, and provide a slick UI element to improve t
 In the above example code, you can see that we're checking to first see if the `isFavorite` flag is set, indicating whether or not the user is already marked as a favorite, this is needed since this is a dynamic edit action, and we want the `title` property to reflect to the user if its adding or removing a favorite. The same is done on the `color` property for the edit action.
 
 <div style="text-align:center"/>
-	<img src="/images/editAction-2.png" />
+	<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/editAction-2.png" />
 </div>
 
 
@@ -380,8 +374,8 @@ The profile details screen provides a view of the contact with all their informa
 Also users can manage whether or not the contact is a favorite from this screen as well. The below screenshots showcase how this screen looks on both Android and iOS, note that outside of the platform specific UI, the view itself looks almost identical.
 
 <div style="text-align:center">
-		<img src="/images/profile-android.png" style="width:200; height: auto;"/>
-		<img src="/images/profile-ios.png" style="margin-right: 20px; width:200; height: auto;"/>
+		<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/profile-android.png" style="width:200; height: auto;"/>
+		<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/profile-ios.png" style="margin-right: 20px; width:200; height: auto;"/>
 </div>
 
 ##### Map View
@@ -492,7 +486,7 @@ Font Icons provide many benefits to your application that normal images do not.
 The entire application leverages font icons, for example the Favorites in the directory view, however we see it best leveraged here on the Profile Details View.
 
 <div style="text-align:center;"/>
-	<img src="/images/font-icons.png" />
+	<img src="https://raw.githubusercontent.com/appcelerator-se/corporate-directory/master/screenshots/font-icons.png" />
 </div>
 
 The three major buttons for interacting with the Contact are all styled `Ti.UI.Labels` with their text property set to the correct unicode character to reference the icon of choice. All of these are predefined within the stylesheet `app/styles/profile.tss` and are referenced as class on the Label object using the `icon icon-*` representation. Predefining the icons as a Titanium style class dramatically improves your ability to access the right unicode character from the custom font.

@@ -1,7 +1,7 @@
 Table Of Contents
 
-* [Features & Design](https://github.com/appcelerator-se/corporate-directory/wiki#features--design)
-* App Framework
+* [Cross Platform Navigation](https://github.com/appcelerator-se/corporate-directory/wiki#Cross Platform Navigation)
+* [Splash Screen](https://github.com/appcelerator-se/corporate-directory/wiki#Splash Screen)
 * Directory List
 * Contact Details
 * Extending the App
